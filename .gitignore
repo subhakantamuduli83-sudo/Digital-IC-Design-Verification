@@ -1,0 +1,11 @@
+# Compiled simulation binaries
+*.vvp
+
+# Optional: Waveform dumps (uncomment if you don't want to push .vcd files)
+# *.vcd
+
+# OS / Editor temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
